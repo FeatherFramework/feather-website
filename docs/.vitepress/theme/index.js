@@ -1,13 +1,16 @@
 import DefaultTheme from "vitepress/theme";
-import './tailwind.postcss'
-import "./custom.css";
+import "./style.css";
+import Layout from "./Layout.vue";
 
+import HomePage from "./components/HomePage.vue";
+import OpenSourceCta from "./components/OpenSourceCta.vue";
 
-import Locale from './Locale.vue'
-
+/** @type {import('vitepress').Theme} */
 export default {
-  ...DefaultTheme,
-  // override the Layout with a wrapper component that
-  // injects the slots
-  Layout: Locale
-}
+  extends: DefaultTheme,
+  Layout,
+  enhanceApp({ app }) {
+    app.component("HomePage", HomePage);
+    app.component("OpenSourceCta", OpenSourceCta);
+  },
+};

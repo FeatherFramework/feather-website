@@ -1,0 +1,33 @@
+// Pages that moved. GitHub Pages has no server redirects, so the 404 page
+// looks the old path up here and sends the reader to its new home.
+// Keys are lower-case paths without a trailing slash or ".html".
+export const redirects = {
+  "/roadmap": "/",
+  "/api/resources/core": "/api/Initialize",
+  "/api/resources/character": "/api/Character",
+  "/api/resources/notify": "/api/Notifications",
+  "/api/resources/routing": "/api/Instances",
+  "/api/resources/menuv2": "/api/Menu",
+  "/api/resources/menuv1": "/api/Menu-v1",
+  "/api/resources/admin": "/api/Admin",
+  "/api/resources/hud": "/api/HUD",
+  "/api/resources/pvp": "/api/PVP",
+  "/api/resources/settings": "/api/Settings",
+  "/api/resources/versioner": "/api/Versioner",
+  "/api/resources/world": "/api/World",
+  "/api/resources/roles": "/api/Admin",
+  "/api/toolkit/overview": "/api/Toolkit",
+  "/api/toolkit/models-and-entities": "/api/Objects",
+  "/api/toolkit/blips": "/api/Blips",
+  "/api/toolkit/controls-and-keys": "/api/Keys",
+  "/api/toolkit/prompts": "/api/Prompts",
+  "/api/toolkit/rendering-and-clipboard": "/api/Render-Text",
+  "/api/mysql": "/api/Database",
+  "/api/horses": "/api",
+  "/api/dataview": "/api",
+  "/api/files": "/api",
+  "/api/math": "/api",
+  "/api/pretty-print": "/api",
+  "/api/version-checks": "/api/Versioner",
+  "/api/discord-webhooks": "/api",
+};

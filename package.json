@@ -1,33 +1,19 @@
 {
   "name": "feather-website",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Website and documentation for Feather Framework, the open-source RedM framework",
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
-    "serve": "vitepress serve docs"
+    "serve": "vitepress serve docs",
+    "preview": "vitepress serve docs"
   },
   "author": "bytesizd",
-  "license": "ISC",
-  "dependencies": {
-    "@google-translate-select/vue3": "^0.1.1",
-    "vitepress": "^1.0.0-rc.13",
-    "vitepress-plugin-auto-sidebar": "^1.1.0",
-    "vue": "^3.3.4"
-  },
+  "license": "GPL-3.0-only",
   "devDependencies": {
-    "autoprefixer": "^10.5.4",
-    "flexsearch": "^0.7.31",
-    "markdown-it": "^15.0.0",
-    "postcss": "^8.5.26",
-    "tailwindcss": "^3.4.19",
-    "vitepress-plugin-search": "^1.0.4-alpha.20"
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.47"
   },
-  "postcss": {
-    "plugins": {
-      "tailwindcss": {},
-      "autoprefixer": {}
-    }
-  }
+  "private": true,
+  "type": "module"
 }
