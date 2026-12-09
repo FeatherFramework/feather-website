@@ -9,6 +9,8 @@ const SITE_DESCRIPTION =
 const OG_IMAGE = `${SITE_URL}/og-image.png`;
 const GITHUB = "https://github.com/FeatherFramework";
 const DISCORD = "https://discord.gg/zBCPbPJGZw";
+// Google Analytics 4 measurement ID for the featherframework.net web stream.
+const GA_ID = "G-Z5YERBJ3TJ";
 
 /**
  * API sidebar. Pages are grouped by hand so the docs read in a sensible order;
@@ -127,6 +129,14 @@ export default defineConfig({
     ["meta", { property: "og:image:alt", content: "Feather Framework, the open-source RedM framework" }],
     ["meta", { name: "twitter:card", content: "summary_large_image" }],
     ["meta", { name: "twitter:image", content: OG_IMAGE }],
+    // Google Analytics. Client-side route changes are picked up by GA4's
+    // enhanced measurement (history events), so no router hook is needed.
+    ["script", { async: "", src: `https://www.googletagmanager.com/gtag/js?id=${GA_ID}` }],
+    [
+      "script",
+      {},
+      `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","${GA_ID}");`,
+    ],
   ],
 
   transformHead({ pageData, siteData }) {
